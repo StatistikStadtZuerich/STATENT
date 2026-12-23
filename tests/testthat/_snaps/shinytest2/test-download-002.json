@@ -1,0 +1,413 @@
+{
+  "input": {
+    "input_widgets-select_area": "Ganze Stadt",
+    "input_widgets-select_legal": "Einzelfirmen",
+    "input_widgets-select_sector": "Alle Sektoren",
+    "input_widgets-select_size": "Mittlere Unternehmen",
+    "input_widgets-select_year": [
+      2011,
+      2023
+    ],
+    "query_start": 1,
+    "results-table_chart-results_table__reactable__page": 1,
+    "results-table_chart-results_table__reactable__pageSize": 15,
+    "results-table_chart-results_table__reactable__pages": 1,
+    "results-table_chart-results_table__reactable__selected": null,
+    "results-table_chart-results_table__reactable__sorted": null
+  },
+  "output": {
+    "results-subSubtitle": "<h3>Mittlere Unternehmen, Einzelfirmen<\/h3>",
+    "results-subtitle": "<h2>Alle Sektoren<\/h2>",
+    "results-tableTitle": "<p>Die folgende Tabelle entspricht Ihren Suchkriterien<\/p>",
+    "results-table_chart-results_table": {
+      "x": {
+        "tag": {
+          "name": "Reactable",
+          "attribs": {
+            "data": {
+              "Jahr": [
+                "2011",
+                "2012",
+                "2013",
+                "2014",
+                "2015",
+                "2016",
+                "2017",
+                "2018",
+                "2019",
+                "2020",
+                "2021",
+                "2022",
+                "2023"
+              ],
+              "Arbeitsstaetten": [
+                3,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                4,
+                2,
+                1
+              ],
+              "AnzBesch": [
+                250,
+                112,
+                97,
+                97,
+                99,
+                106,
+                110,
+                164,
+                151,
+                147,
+                293,
+                142,
+                73
+              ],
+              "AnzBeschW": [
+                52,
+                11,
+                11,
+                10,
+                10,
+                8,
+                8,
+                19,
+                16,
+                12,
+                92,
+                14,
+                4
+              ],
+              "AnzBeschM": [
+                198,
+                101,
+                86,
+                87,
+                89,
+                98,
+                102,
+                145,
+                135,
+                135,
+                201,
+                128,
+                69
+              ],
+              "AnzVZA": [
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                237,
+                "NA",
+                "NA"
+              ],
+              "AnzVZAW": [
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                61,
+                "NA",
+                "NA"
+              ],
+              "AnzVZAM": [
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                "NA",
+                176,
+                "NA",
+                "NA"
+              ]
+            },
+            "columns": [
+              {
+                "id": "Jahr",
+                "name": "Jahr",
+                "type": "character",
+                "cell": [
+                  "2011",
+                  "2012",
+                  "2013",
+                  "2014",
+                  "2015",
+                  "2016",
+                  "2017",
+                  "2018",
+                  "2019",
+                  "2020",
+                  "2021",
+                  "2022",
+                  "2023"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "width": 65,
+                "sticky": "left"
+              },
+              {
+                "id": "Arbeitsstaetten",
+                "name": "Arbeits-\nstätten",
+                "type": "numeric",
+                "cell": [
+                  "3",
+                  "1",
+                  "1",
+                  "1",
+                  "1",
+                  "1",
+                  "1",
+                  "2",
+                  "2",
+                  "2",
+                  "4",
+                  "2",
+                  "1"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom"
+              },
+              {
+                "id": "AnzBesch",
+                "name": "<span class='hide-mobile'>Total<\/span><span class='show-mobile'>Beschäftigte<\/span>",
+                "type": "numeric",
+                "cell": [
+                  "250",
+                  "112",
+                  "97",
+                  "97",
+                  "99",
+                  "106",
+                  "110",
+                  "164",
+                  "151",
+                  "147",
+                  "293",
+                  "142",
+                  "73"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "html": true
+              },
+              {
+                "id": "AnzBeschW",
+                "name": "Frauen",
+                "type": "numeric",
+                "cell": [
+                  "52",
+                  "11",
+                  "11",
+                  "10",
+                  "10",
+                  "8",
+                  "8",
+                  "19",
+                  "16",
+                  "12",
+                  "92",
+                  "14",
+                  "4"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "className": "hide-mobile",
+                "headerClassName": "hide-mobile"
+              },
+              {
+                "id": "AnzBeschM",
+                "name": "Männer",
+                "type": "numeric",
+                "cell": [
+                  "198",
+                  "101",
+                  "86",
+                  "87",
+                  "89",
+                  "98",
+                  "102",
+                  "145",
+                  "135",
+                  "135",
+                  "201",
+                  "128",
+                  "69"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "className": "hide-mobile",
+                "headerClassName": "hide-mobile"
+              },
+              {
+                "id": "AnzVZA",
+                "name": "<span class='hide-mobile'>Total<\/span><span class='show-mobile'>Vollzeit-\näquivalente<\/span>",
+                "type": "numeric",
+                "cell": [
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "237",
+                  "( )",
+                  "( )"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "html": true
+              },
+              {
+                "id": "AnzVZAW",
+                "name": "Frauen",
+                "type": "numeric",
+                "cell": [
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "61",
+                  "( )",
+                  "( )"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "className": "hide-mobile",
+                "headerClassName": "hide-mobile"
+              },
+              {
+                "id": "AnzVZAM",
+                "name": "Männer",
+                "type": "numeric",
+                "cell": [
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "( )",
+                  "176",
+                  "( )",
+                  "( )"
+                ],
+                "minWidth": 90,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "className": "hide-mobile",
+                "headerClassName": "hide-mobile"
+              }
+            ],
+            "columnGroups": [
+              {
+                "name": "<span class='hide-mobile'>Beschäftigte<\/span>",
+                "html": true,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "columns": [
+                  "AnzBesch",
+                  "AnzBeschW",
+                  "AnzBeschM"
+                ]
+              },
+              {
+                "name": "<span class='hide-mobile'>Vollzeitäquivalente<\/span>",
+                "html": true,
+                "align": "left",
+                "headerVAlign": "bottom",
+                "columns": [
+                  "AnzVZA",
+                  "AnzVZAW",
+                  "AnzVZAM"
+                ]
+              }
+            ],
+            "defaultPageSize": 15,
+            "paginationType": "simple",
+            "className": "table-striped",
+            "rowClassName": "function(rowInfo) {return rowInfo.selected ? 'selected' : ''}",
+            "rowStyle": "function(rowInfo) {if (rowInfo.selected) { return { backgroundColor: '#F2F2F2'}}}",
+            "theme": {
+              "borderColor": "#DEDEDE"
+            },
+            "language": {
+              "noData": "Keine Einträge gefunden",
+              "pageNext": "❯",
+              "pagePrevious": "❮",
+              "pageNumbers": "{page} von {pages}",
+              "pageInfo": "{rowStart} bis {rowEnd} von {rows} Einträgen",
+              "pageNextLabel": "Nächste Seite",
+              "pagePreviousLabel": "Vorherige Seite"
+            },
+            "dataKey": "<hash>",
+            "static": false
+          },
+          "children": [
+
+          ]
+        },
+        "class": "reactR_markup"
+      },
+      "evals": [
+        "tag.attribs.rowClassName",
+        "tag.attribs.rowStyle"
+      ],
+      "jsHooks": [
+
+      ],
+      "deps": [
+
+      ]
+    },
+    "results-title": "<h1>Ganze Stadt<\/h1>"
+  },
+  "export": {
+
+  }
+}

@@ -1,0 +1,42 @@
+Package: statent
+Title: STATENT-Tool
+Version: 0.0.0.9000
+Authors@R: 
+    c(person("Aline", "Metzler", , "aline.metzler@zuerich.ch", role = c("cre", "aut")),
+    person("Statistik stadt Zürich", , , "statistik@zuerich.ch", role = c("cph", "fnd"))
+  )
+Description: Ein Tool zum Zusammenstellen von Anzahl Arbeitsstätten,
+    Beschäftigten und Betrieben nach Zeit, Raum, Branche, Rechtsform und
+    Betriebsgrösse.
+License: MIT + file LICENSE
+Imports: 
+    config (>= 0.3.2),
+    data.table,
+    dplyr,
+    golem (>= 0.4.1),
+    htmltools,
+    jsonlite,
+    openxlsx,
+    reactable,
+    readr,
+    readxl,
+    shiny (>= 1.8.0),
+    shinycssloaders,
+    shinyjs,
+    tidyr,
+    zuericssstyle
+Suggests: 
+    devtools,
+    pkgload,
+    shinytest2,
+    testthat (>= 3.0.0),
+    usethis,
+    withr
+Remotes: 
+    github::StatistikStadtZuerich/zuericssstyle
+Config/testthat/edition: 3
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 4.1)
+Config/roxygen2/version: 8.1.1
